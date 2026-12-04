@@ -31,7 +31,7 @@
 
         <h3>My Questions and your Answers</h3>
 
-            <form action="#">
+            <form method="post" action="#">
                 <label for="myName">*Who are you? </label>
                 <input type="text" id="myName" name="myName" required>
 
@@ -46,6 +46,16 @@
 
                 <input type="submit" value="Submit">
             </form>
+
+            <script>
+                document.getElementById("myForm").addEventListener("submit", function(event) {
+                    event.preventDefault();
+
+                    alert("Thanks for submitting my form!");
+
+                    this.reset();
+                });
+            </script>
 
             <div id = "contact"> <br>
         <span class = "resort">Copyright</span>  <br>
